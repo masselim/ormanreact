@@ -1,0 +1,32 @@
+.carousel-main {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+      }
+      .carousel-main__container {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+      }
+      .carousel-main__item {
+        min-width: 100%;
+        box-sizing: border-box;
+      }
+      .carousel-main__item img {
+        width: 100%;
+        height: auto;
+      }
+      .carousel-main__controls {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        transform: translateY(-50%);
+      }
+      .carousel-main__control {
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+      }
